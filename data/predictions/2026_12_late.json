@@ -1,0 +1,214 @@
+{
+  "season": 2026,
+  "week": 12,
+  "pass": "late",
+  "generated_at_utc": "2026-11-29T14:52:40.898264+00:00",
+  "gate": {
+    "earliest_kickoff_utc": "2026-11-29T18:00:00+00:00",
+    "seconds_before_first_kickoff": 11239
+  },
+  "model": {
+    "learner": "linear",
+    "params": {
+      "C": 0.1,
+      "alpha": 10.0
+    },
+    "n_features": 30,
+    "feature_hash": "1a05ece3a281",
+    "n_train": 6667,
+    "trained_through_game": "2026_12_DEN_PIT",
+    "trained_through_utc": "2026-11-27T20:00:00+00:00",
+    "trained_at_utc": "2026-11-29T14:52:40.895320+00:00",
+    "code_version": "e9ccb86"
+  },
+  "n_games": 11,
+  "predictions": [
+    {
+      "game_id": "2026_12_ATL_MIN",
+      "kickoff_utc": "2026-11-29T18:00:00+00:00",
+      "home_team": "MIN",
+      "away_team": "ATL",
+      "p_home": 0.7339,
+      "pred_margin": 7.52,
+      "pick": "MIN",
+      "vegas": {
+        "spread_line": 6.5,
+        "total_line": 41.5,
+        "p_home_moneyline": 0.7268851585398347,
+        "p_home_from_spread": 0.7120454052494662,
+        "n_books": 3
+      },
+      "feature_as_of_utc": "2026-11-28T00:00:00+00:00"
+    },
+    {
+      "game_id": "2026_12_BAL_HOU",
+      "kickoff_utc": "2026-11-29T18:00:00+00:00",
+      "home_team": "HOU",
+      "away_team": "BAL",
+      "p_home": 0.7713,
+      "pred_margin": 9.08,
+      "pick": "HOU",
+      "vegas": {
+        "spread_line": 6.5,
+        "total_line": 47.5,
+        "p_home_moneyline": 0.717453505007153,
+        "p_home_from_spread": 0.7120454052494662,
+        "n_books": 3
+      },
+      "feature_as_of_utc": "2026-11-28T00:00:00+00:00"
+    },
+    {
+      "game_id": "2026_12_NO_CIN",
+      "kickoff_utc": "2026-11-29T18:00:00+00:00",
+      "home_team": "CIN",
+      "away_team": "NO",
+      "p_home": 0.7982,
+      "pred_margin": 10.92,
+      "pick": "CIN",
+      "vegas": {
+        "spread_line": 9.5,
+        "total_line": 48.5,
+        "p_home_moneyline": 0.8107855213910077,
+        "p_home_from_spread": 0.7929804747804502,
+        "n_books": 3
+      },
+      "feature_as_of_utc": "2026-11-28T00:00:00+00:00"
+    },
+    {
+      "game_id": "2026_12_NYG_IND",
+      "kickoff_utc": "2026-11-29T18:00:00+00:00",
+      "home_team": "IND",
+      "away_team": "NYG",
+      "p_home": 0.4577,
+      "pred_margin": -1.09,
+      "pick": "NYG",
+      "vegas": {
+        "spread_line": -4.5,
+        "total_line": 41.5,
+        "p_home_moneyline": 0.31107625333768074,
+        "p_home_from_spread": 0.33195294471126036,
+        "n_books": 3
+      },
+      "feature_as_of_utc": "2026-11-28T00:00:00+00:00"
+    },
+    {
+      "game_id": "2026_12_NYJ_MIA",
+      "kickoff_utc": "2026-11-29T18:00:00+00:00",
+      "home_team": "MIA",
+      "away_team": "NYJ",
+      "p_home": 0.4095,
+      "pred_margin": -1.96,
+      "pick": "NYJ",
+      "vegas": {
+        "spread_line": -6.0,
+        "total_line": 39.5,
+        "p_home_moneyline": 0.29556650246305427,
+        "p_home_from_spread": 0.2853271039199031,
+        "n_books": 3
+      },
+      "feature_as_of_utc": "2026-11-28T00:00:00+00:00"
+    },
+    {
+      "game_id": "2026_12_TEN_JAX",
+      "kickoff_utc": "2026-11-29T18:00:00+00:00",
+      "home_team": "JAX",
+      "away_team": "TEN",
+      "p_home": 0.9003,
+      "pred_margin": 16.28,
+      "pick": "JAX",
+      "vegas": {
+        "spread_line": 13.5,
+        "total_line": 47.5,
+        "p_home_moneyline": 0.8757062146892656,
+        "p_home_from_spread": 0.8728631041399082,
+        "n_books": 3
+      },
+      "feature_as_of_utc": "2026-11-28T00:00:00+00:00"
+    },
+    {
+      "game_id": "2026_12_NE_LAC",
+      "kickoff_utc": "2026-11-29T21:05:00+00:00",
+      "home_team": "LAC",
+      "away_team": "NE",
+      "p_home": 0.2045,
+      "pred_margin": -9.22,
+      "pick": "NE",
+      "vegas": {
+        "spread_line": -3.0,
+        "total_line": 36.5,
+        "p_home_moneyline": 0.38450899031811897,
+        "p_home_from_spread": 0.3821241292883114,
+        "n_books": 3
+      },
+      "feature_as_of_utc": "2026-11-28T00:00:00+00:00"
+    },
+    {
+      "game_id": "2026_12_SEA_SF",
+      "kickoff_utc": "2026-11-29T21:25:00+00:00",
+      "home_team": "SF",
+      "away_team": "SEA",
+      "p_home": 0.4226,
+      "pred_margin": -1.14,
+      "pick": "SEA",
+      "vegas": {
+        "spread_line": -1.5,
+        "total_line": 41.5,
+        "p_home_moneyline": 0.4782608695652174,
+        "p_home_from_spread": 0.4349412431491092,
+        "n_books": 3
+      },
+      "feature_as_of_utc": "2026-11-28T00:00:00+00:00"
+    },
+    {
+      "game_id": "2026_12_WAS_ARI",
+      "kickoff_utc": "2026-11-29T21:25:00+00:00",
+      "home_team": "ARI",
+      "away_team": "WAS",
+      "p_home": 0.3693,
+      "pred_margin": -3.61,
+      "pick": "WAS",
+      "vegas": {
+        "spread_line": -6.5,
+        "total_line": 41.5,
+        "p_home_moneyline": 0.26645768025078376,
+        "p_home_from_spread": 0.27068897926938956,
+        "n_books": 3
+      },
+      "feature_as_of_utc": "2026-11-28T00:00:00+00:00"
+    },
+    {
+      "game_id": "2026_12_LV_CLE",
+      "kickoff_utc": "2026-11-30T01:20:00+00:00",
+      "home_team": "CLE",
+      "away_team": "LV",
+      "p_home": 0.7172,
+      "pred_margin": 6.63,
+      "pick": "CLE",
+      "vegas": {
+        "spread_line": 6.0,
+        "total_line": 38.5,
+        "p_home_moneyline": 0.6900916630292449,
+        "p_home_from_spread": 0.6968616863445736,
+        "n_books": 3
+      },
+      "feature_as_of_utc": "2026-11-28T00:00:00+00:00"
+    },
+    {
+      "game_id": "2026_12_CAR_TB",
+      "kickoff_utc": "2026-12-01T01:15:00+00:00",
+      "home_team": "TB",
+      "away_team": "CAR",
+      "p_home": 0.6438,
+      "pred_margin": 4.54,
+      "pick": "TB",
+      "vegas": {
+        "spread_line": 3.0,
+        "total_line": 43.5,
+        "p_home_moneyline": 0.5990922844175491,
+        "p_home_from_spread": 0.5974259172947018,
+        "n_books": 3
+      },
+      "feature_as_of_utc": "2026-11-28T00:00:00+00:00"
+    }
+  ]
+}
