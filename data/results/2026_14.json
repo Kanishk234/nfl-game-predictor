@@ -1,0 +1,120 @@
+{
+  "season": 2026,
+  "week": 14,
+  "n_games": 15,
+  "n_predicted": 15,
+  "n_graded": 1,
+  "complete": false,
+  "passes": [
+    "early"
+  ],
+  "official_rule": "latest pass generated before each game's actual kickoff",
+  "rescheduled_games": [],
+  "summary": {
+    "n": 1,
+    "model": {
+      "n": 1,
+      "accuracy": 1.0,
+      "brier": 0.17682024999999998,
+      "log_loss": 0.5455896162023306,
+      "auc": NaN,
+      "ece": 0.4205,
+      "spread_mae": 0.5700000000000001,
+      "ats": {
+        "n": 1,
+        "mae": 0.5700000000000001,
+        "rmse": 0.5700000000000001,
+        "ats_w": 1,
+        "ats_l": 0,
+        "ats_push": 0,
+        "ats_pct": 1.0,
+        "breakeven": 0.5238
+      }
+    },
+    "vegas": {
+      "n": 1,
+      "accuracy": 1.0,
+      "brier": 0.10204475308641973,
+      "log_loss": 0.3848458209054287,
+      "auc": NaN,
+      "ece": 0.3194444444444444,
+      "spread_mae": 3.5
+    },
+    "n_with_line": 1,
+    "head_to_head": {
+      "disagreements": 0,
+      "we_were_right": 0,
+      "vegas_was_right": 0
+    }
+  },
+  "by_pass": {
+    "early": {
+      "n": 1,
+      "model": {
+        "n": 1,
+        "accuracy": 1.0,
+        "brier": 0.17682024999999998,
+        "log_loss": 0.5455896162023306,
+        "auc": NaN,
+        "ece": 0.4205,
+        "spread_mae": 0.5700000000000001,
+        "ats": {
+          "n": 1,
+          "mae": 0.5700000000000001,
+          "rmse": 0.5700000000000001,
+          "ats_w": 1,
+          "ats_l": 0,
+          "ats_push": 0,
+          "ats_pct": 1.0,
+          "breakeven": 0.5238
+        }
+      },
+      "vegas": {
+        "n": 1,
+        "accuracy": 1.0,
+        "brier": 0.10204475308641973,
+        "log_loss": 0.3848458209054287,
+        "auc": NaN,
+        "ece": 0.3194444444444444,
+        "spread_mae": 3.5
+      },
+      "n_with_line": 1,
+      "head_to_head": {
+        "disagreements": 0,
+        "we_were_right": 0,
+        "vegas_was_right": 0
+      }
+    }
+  },
+  "games": [
+    {
+      "game_id": "2026_14_MIN_NE",
+      "pass": "early",
+      "kickoff_utc": "2026-12-11T01:15:00+00:00",
+      "home_team": "NE",
+      "away_team": "MIN",
+      "home_score": 9,
+      "away_score": 10,
+      "margin": -1.0,
+      "home_win": 0,
+      "winner": "MIN",
+      "pick": "MIN",
+      "model": {
+        "p_home": 0.4205,
+        "pred_margin": -1.57,
+        "pick": "MIN",
+        "correct": 1,
+        "brier": 0.17682024999999998,
+        "abs_error": 0.5700000000000001,
+        "ats": "win"
+      },
+      "vegas": {
+        "p_home": 0.3194444444444444,
+        "spread_line": -4.5,
+        "correct": 1,
+        "brier": 0.10204475308641973,
+        "abs_error": 3.5
+      }
+    }
+  ]
+}
