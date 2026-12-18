@@ -1,0 +1,120 @@
+{
+  "season": 2026,
+  "week": 15,
+  "n_games": 16,
+  "n_predicted": 16,
+  "n_graded": 1,
+  "complete": false,
+  "passes": [
+    "early"
+  ],
+  "official_rule": "latest pass generated before each game's actual kickoff",
+  "rescheduled_games": [],
+  "summary": {
+    "n": 1,
+    "model": {
+      "n": 1,
+      "accuracy": 1.0,
+      "brier": 0.05456896,
+      "log_loss": 0.2660510523254863,
+      "auc": NaN,
+      "ece": 0.2336,
+      "spread_mae": 0.8800000000000008,
+      "ats": {
+        "n": 1,
+        "mae": 0.8800000000000008,
+        "rmse": 0.8800000000000008,
+        "ats_w": 0,
+        "ats_l": 0,
+        "ats_push": 1,
+        "ats_pct": NaN,
+        "breakeven": 0.5238
+      }
+    },
+    "vegas": {
+      "n": 1,
+      "accuracy": 1.0,
+      "brier": 0.03267787909376918,
+      "log_loss": 0.19939069528738845,
+      "auc": NaN,
+      "ece": 0.18077023840712603,
+      "spread_mae": 0.0
+    },
+    "n_with_line": 1,
+    "head_to_head": {
+      "disagreements": 0,
+      "we_were_right": 0,
+      "vegas_was_right": 0
+    }
+  },
+  "by_pass": {
+    "early": {
+      "n": 1,
+      "model": {
+        "n": 1,
+        "accuracy": 1.0,
+        "brier": 0.05456896,
+        "log_loss": 0.2660510523254863,
+        "auc": NaN,
+        "ece": 0.2336,
+        "spread_mae": 0.8800000000000008,
+        "ats": {
+          "n": 1,
+          "mae": 0.8800000000000008,
+          "rmse": 0.8800000000000008,
+          "ats_w": 0,
+          "ats_l": 0,
+          "ats_push": 1,
+          "ats_pct": NaN,
+          "breakeven": 0.5238
+        }
+      },
+      "vegas": {
+        "n": 1,
+        "accuracy": 1.0,
+        "brier": 0.03267787909376918,
+        "log_loss": 0.19939069528738845,
+        "auc": NaN,
+        "ece": 0.18077023840712603,
+        "spread_mae": 0.0
+      },
+      "n_with_line": 1,
+      "head_to_head": {
+        "disagreements": 0,
+        "we_were_right": 0,
+        "vegas_was_right": 0
+      }
+    }
+  },
+  "games": [
+    {
+      "game_id": "2026_15_SF_LAC",
+      "pass": "early",
+      "kickoff_utc": "2026-12-18T01:15:00+00:00",
+      "home_team": "LAC",
+      "away_team": "SF",
+      "home_score": 21,
+      "away_score": 31,
+      "margin": -10.0,
+      "home_win": 0,
+      "winner": "SF",
+      "pick": "SF",
+      "model": {
+        "p_home": 0.2336,
+        "pred_margin": -9.12,
+        "pick": "SF",
+        "correct": 1,
+        "brier": 0.05456896,
+        "abs_error": 0.8800000000000008,
+        "ats": "push"
+      },
+      "vegas": {
+        "p_home": 0.18077023840712603,
+        "spread_line": -10.0,
+        "correct": 1,
+        "brier": 0.03267787909376918,
+        "abs_error": 0.0
+      }
+    }
+  ]
+}
