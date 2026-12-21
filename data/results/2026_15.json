@@ -3,86 +3,124 @@
   "week": 15,
   "n_games": 16,
   "n_predicted": 16,
-  "n_graded": 1,
+  "n_graded": 15,
   "complete": false,
   "passes": [
-    "early"
+    "early",
+    "late"
   ],
   "official_rule": "latest pass generated before each game's actual kickoff",
   "rescheduled_games": [],
   "summary": {
-    "n": 1,
+    "n": 15,
     "model": {
-      "n": 1,
-      "accuracy": 1.0,
-      "brier": 0.05456896,
-      "log_loss": 0.2660510523254863,
-      "auc": NaN,
-      "ece": 0.2336,
-      "spread_mae": 0.8800000000000008,
+      "n": 15,
+      "accuracy": 0.6,
+      "brier": 0.22943963199999998,
+      "log_loss": 0.6446488400104882,
+      "auc": 0.6666666666666667,
+      "ece": 0.22589333333333333,
+      "spread_mae": 8.229333333333333,
       "ats": {
-        "n": 1,
-        "mae": 0.8800000000000008,
-        "rmse": 0.8800000000000008,
-        "ats_w": 0,
-        "ats_l": 0,
+        "n": 15,
+        "mae": 8.229333333333333,
+        "rmse": 11.55839031468771,
+        "ats_w": 6,
+        "ats_l": 8,
         "ats_push": 1,
-        "ats_pct": NaN,
+        "ats_pct": 0.42857142857142855,
         "breakeven": 0.5238
       }
     },
     "vegas": {
-      "n": 1,
-      "accuracy": 1.0,
-      "brier": 0.03267787909376918,
-      "log_loss": 0.19939069528738845,
-      "auc": NaN,
-      "ece": 0.18077023840712603,
-      "spread_mae": 0.0
+      "n": 15,
+      "accuracy": 0.6,
+      "brier": 0.2350049736485202,
+      "log_loss": 0.6533012190525121,
+      "auc": 0.611111111111111,
+      "ece": 0.27633874064091435,
+      "spread_mae": 8.133333333333333
     },
-    "n_with_line": 1,
+    "n_with_line": 15,
     "head_to_head": {
-      "disagreements": 0,
-      "we_were_right": 0,
-      "vegas_was_right": 0
+      "disagreements": 2,
+      "we_were_right": 1,
+      "vegas_was_right": 1
     }
   },
   "by_pass": {
     "early": {
-      "n": 1,
+      "n": 15,
       "model": {
-        "n": 1,
-        "accuracy": 1.0,
-        "brier": 0.05456896,
-        "log_loss": 0.2660510523254863,
-        "auc": NaN,
-        "ece": 0.2336,
-        "spread_mae": 0.8800000000000008,
+        "n": 15,
+        "accuracy": 0.6,
+        "brier": 0.22957478866666667,
+        "log_loss": 0.6449641372151087,
+        "auc": 0.6666666666666667,
+        "ece": 0.2260466666666667,
+        "spread_mae": 8.228,
         "ats": {
-          "n": 1,
-          "mae": 0.8800000000000008,
-          "rmse": 0.8800000000000008,
-          "ats_w": 0,
-          "ats_l": 0,
+          "n": 15,
+          "mae": 8.228,
+          "rmse": 11.558099036317925,
+          "ats_w": 6,
+          "ats_l": 8,
           "ats_push": 1,
-          "ats_pct": NaN,
+          "ats_pct": 0.42857142857142855,
           "breakeven": 0.5238
         }
       },
       "vegas": {
-        "n": 1,
-        "accuracy": 1.0,
-        "brier": 0.03267787909376918,
-        "log_loss": 0.19939069528738845,
-        "auc": NaN,
-        "ece": 0.18077023840712603,
-        "spread_mae": 0.0
+        "n": 15,
+        "accuracy": 0.5333333333333333,
+        "brier": 0.23361320030944635,
+        "log_loss": 0.6492664718953162,
+        "auc": 0.6203703703703703,
+        "ece": 0.24028222892921128,
+        "spread_mae": 8.266666666666667
       },
-      "n_with_line": 1,
+      "n_with_line": 15,
       "head_to_head": {
-        "disagreements": 0,
-        "we_were_right": 0,
+        "disagreements": 1,
+        "we_were_right": 1,
         "vegas_was_right": 0
+      }
+    },
+    "late": {
+      "n": 12,
+      "model": {
+        "n": 12,
+        "accuracy": 0.5,
+        "brier": 0.27151457249999994,
+        "log_loss": 0.7361472373079855,
+        "auc": 0.5428571428571429,
+        "ece": 0.273925,
+        "spread_mae": 9.9575,
+        "ats": {
+          "n": 12,
+          "mae": 9.9575,
+          "rmse": 12.891291957493372,
+          "ats_w": 4,
+          "ats_l": 8,
+          "ats_push": 0,
+          "ats_pct": 0.3333333333333333,
+          "breakeven": 0.5238
+        }
+      },
+      "vegas": {
+        "n": 12,
+        "accuracy": 0.5,
+        "brier": 0.2749383836449881,
+        "log_loss": 0.7415522920072003,
+        "auc": 0.5142857142857142,
+        "ece": 0.28285129309828355,
+        "spread_mae": 9.625
+      },
+      "n_with_line": 12,
+      "head_to_head": {
+        "disagreements": 2,
+        "we_were_right": 1,
+        "vegas_was_right": 1
       }
     }
   },
@@ -114,6 +152,412 @@
         "correct": 1,
         "brier": 0.03267787909376918,
         "abs_error": 0.0
+      }
+    },
+    {
+      "game_id": "2026_15_SEA_PHI",
+      "pass": "early",
+      "kickoff_utc": "2026-12-19T22:00:00+00:00",
+      "home_team": "PHI",
+      "away_team": "SEA",
+      "home_score": 17,
+      "away_score": 25,
+      "margin": -8.0,
+      "home_win": 0,
+      "winner": "SEA",
+      "pick": "SEA",
+      "model": {
+        "p_home": 0.1789,
+        "pred_margin": -10.99,
+        "pick": "SEA",
+        "correct": 1,
+        "brier": 0.03200521,
+        "abs_error": 2.99,
+        "ats": "win"
+      },
+      "vegas": {
+        "p_home": 0.16129032258064513,
+        "spread_line": -11.5,
+        "correct": 1,
+        "brier": 0.026014568158168563,
+        "abs_error": 3.5
+      }
+    },
+    {
+      "game_id": "2026_15_CHI_BUF",
+      "pass": "early",
+      "kickoff_utc": "2026-12-20T01:20:00+00:00",
+      "home_team": "BUF",
+      "away_team": "CHI",
+      "home_score": 34,
+      "away_score": 28,
+      "margin": 6.0,
+      "home_win": 1,
+      "winner": "BUF",
+      "pick": "BUF",
+      "model": {
+        "p_home": 0.6888,
+        "pred_margin": 6.08,
+        "pick": "BUF",
+        "correct": 1,
+        "brier": 0.09684544000000002,
+        "abs_error": 0.08000000000000007,
+        "ats": "win"
+      },
+      "vegas": {
+        "p_home": 0.5911949685534592,
+        "spread_line": 3.0,
+        "correct": 1,
+        "brier": 0.1671215537360072,
+        "abs_error": 3.0
+      }
+    },
+    {
+      "game_id": "2026_15_ATL_WAS",
+      "pass": "late",
+      "kickoff_utc": "2026-12-20T18:00:00+00:00",
+      "home_team": "WAS",
+      "away_team": "ATL",
+      "home_score": 21,
+      "away_score": 22,
+      "margin": -1.0,
+      "home_win": 0,
+      "winner": "ATL",
+      "pick": "WAS",
+      "model": {
+        "p_home": 0.7238,
+        "pred_margin": 6.93,
+        "pick": "WAS",
+        "correct": 0,
+        "brier": 0.52388644,
+        "abs_error": 7.93,
+        "ats": "loss"
+      },
+      "vegas": {
+        "p_home": 0.7061093397984082,
+        "spread_line": 5.5,
+        "correct": 0,
+        "brier": 0.49859039975054387,
+        "abs_error": 6.5
+      }
+    },
+    {
+      "game_id": "2026_15_BAL_PIT",
+      "pass": "late",
+      "kickoff_utc": "2026-12-20T18:00:00+00:00",
+      "home_team": "PIT",
+      "away_team": "BAL",
+      "home_score": 13,
+      "away_score": 13,
+      "margin": 0.0,
+      "home_win": 0,
+      "winner": "tie",
+      "pick": "PIT",
+      "model": {
+        "p_home": 0.6673,
+        "pred_margin": 5.22,
+        "pick": "PIT",
+        "correct": null,
+        "brier": 0.44528929,
+        "abs_error": 5.22,
+        "ats": "loss"
+      },
+      "vegas": {
+        "p_home": 0.5656028368794326,
+        "spread_line": 2.5,
+        "correct": null,
+        "brier": 0.319906569086062,
+        "abs_error": 2.5
+      }
+    },
+    {
+      "game_id": "2026_15_CIN_CAR",
+      "pass": "late",
+      "kickoff_utc": "2026-12-20T18:00:00+00:00",
+      "home_team": "CAR",
+      "away_team": "CIN",
+      "home_score": 45,
+      "away_score": 20,
+      "margin": 25.0,
+      "home_win": 1,
+      "winner": "CAR",
+      "pick": "CIN",
+      "model": {
+        "p_home": 0.3736,
+        "pred_margin": -3.7,
+        "pick": "CIN",
+        "correct": 0,
+        "brier": 0.3923769600000001,
+        "abs_error": 28.7,
+        "ats": "loss"
+      },
+      "vegas": {
+        "p_home": 0.38450899031811897,
+        "spread_line": -3.0,
+        "correct": 0,
+        "brier": 0.3788291829992214,
+        "abs_error": 28.0
+      }
+    },
+    {
+      "game_id": "2026_15_CLE_NYG",
+      "pass": "late",
+      "kickoff_utc": "2026-12-20T18:00:00+00:00",
+      "home_team": "NYG",
+      "away_team": "CLE",
+      "home_score": 21,
+      "away_score": 13,
+      "margin": 8.0,
+      "home_win": 1,
+      "winner": "NYG",
+      "pick": "NYG",
+      "model": {
+        "p_home": 0.577,
+        "pred_margin": 2.35,
+        "pick": "NYG",
+        "correct": 1,
+        "brier": 0.17892900000000003,
+        "abs_error": 5.65,
+        "ats": "loss"
+      },
+      "vegas": {
+        "p_home": 0.5766299745977985,
+        "spread_line": 2.5,
+        "correct": 1,
+        "brier": 0.17924217840906073,
+        "abs_error": 5.5
+      }
+    },
+    {
+      "game_id": "2026_15_IND_TEN",
+      "pass": "late",
+      "kickoff_utc": "2026-12-20T18:00:00+00:00",
+      "home_team": "TEN",
+      "away_team": "IND",
+      "home_score": 20,
+      "away_score": 14,
+      "margin": 6.0,
+      "home_win": 1,
+      "winner": "TEN",
+      "pick": "IND",
+      "model": {
+        "p_home": 0.4288,
+        "pred_margin": -1.9,
+        "pick": "IND",
+        "correct": 0,
+        "brier": 0.3262694399999999,
+        "abs_error": 7.9,
+        "ats": "loss"
+      },
+      "vegas": {
+        "p_home": 0.5217391304347826,
+        "spread_line": 1.5,
+        "correct": 1,
+        "brier": 0.2287334593572779,
+        "abs_error": 4.5
+      }
+    },
+    {
+      "game_id": "2026_15_JAX_HOU",
+      "pass": "late",
+      "kickoff_utc": "2026-12-20T18:00:00+00:00",
+      "home_team": "HOU",
+      "away_team": "JAX",
+      "home_score": 10,
+      "away_score": 16,
+      "margin": -6.0,
+      "home_win": 0,
+      "winner": "JAX",
+      "pick": "JAX",
+      "model": {
+        "p_home": 0.4295,
+        "pred_margin": -1.29,
+        "pick": "JAX",
+        "correct": 1,
+        "brier": 0.18447025,
+        "abs_error": 4.71,
+        "ats": "win"
+      },
+      "vegas": {
+        "p_home": 0.6465222348916762,
+        "spread_line": 3.5,
+        "correct": 0,
+        "brier": 0.41799100020932767,
+        "abs_error": 9.5
+      }
+    },
+    {
+      "game_id": "2026_15_MIA_GB",
+      "pass": "late",
+      "kickoff_utc": "2026-12-20T18:00:00+00:00",
+      "home_team": "GB",
+      "away_team": "MIA",
+      "home_score": 28,
+      "away_score": 7,
+      "margin": 21.0,
+      "home_win": 1,
+      "winner": "GB",
+      "pick": "GB",
+      "model": {
+        "p_home": 0.891,
+        "pred_margin": 15.18,
+        "pick": "GB",
+        "correct": 1,
+        "brier": 0.011880999999999997,
+        "abs_error": 5.82,
+        "ats": "win"
+      },
+      "vegas": {
+        "p_home": 0.8757062146892656,
+        "spread_line": 13.5,
+        "correct": 1,
+        "brier": 0.015448945066870941,
+        "abs_error": 7.5
+      }
+    },
+    {
+      "game_id": "2026_15_NO_TB",
+      "pass": "late",
+      "kickoff_utc": "2026-12-20T18:00:00+00:00",
+      "home_team": "TB",
+      "away_team": "NO",
+      "home_score": 20,
+      "away_score": 32,
+      "margin": -12.0,
+      "home_win": 0,
+      "winner": "NO",
+      "pick": "TB",
+      "model": {
+        "p_home": 0.7782,
+        "pred_margin": 8.89,
+        "pick": "TB",
+        "correct": 0,
+        "brier": 0.60559524,
+        "abs_error": 20.89,
+        "ats": "loss"
+      },
+      "vegas": {
+        "p_home": 0.7328244274809161,
+        "spread_line": 6.5,
+        "correct": 0,
+        "brier": 0.5370316415127325,
+        "abs_error": 18.5
+      }
+    },
+    {
+      "game_id": "2026_15_NYJ_ARI",
+      "pass": "late",
+      "kickoff_utc": "2026-12-20T21:05:00+00:00",
+      "home_team": "ARI",
+      "away_team": "NYJ",
+      "home_score": 14,
+      "away_score": 35,
+      "margin": -21.0,
+      "home_win": 0,
+      "winner": "NYJ",
+      "pick": "NYJ",
+      "model": {
+        "p_home": 0.462,
+        "pred_margin": -0.38,
+        "pick": "NYJ",
+        "correct": 1,
+        "brier": 0.21344400000000002,
+        "abs_error": 20.62,
+        "ats": "loss"
+      },
+      "vegas": {
+        "p_home": 0.3337155024158545,
+        "spread_line": -4.5,
+        "correct": 1,
+        "brier": 0.1113660365526662,
+        "abs_error": 16.5
+      }
+    },
+    {
+      "game_id": "2026_15_DAL_LA",
+      "pass": "late",
+      "kickoff_utc": "2026-12-20T21:25:00+00:00",
+      "home_team": "LA",
+      "away_team": "DAL",
+      "home_score": 30,
+      "away_score": 23,
+      "margin": 7.0,
+      "home_win": 1,
+      "winner": "LA",
+      "pick": "LA",
+      "model": {
+        "p_home": 0.7477,
+        "pred_margin": 7.96,
+        "pick": "LA",
+        "correct": 1,
+        "brier": 0.06365528999999999,
+        "abs_error": 0.96,
+        "ats": "win"
+      },
+      "vegas": {
+        "p_home": 0.6464178066311151,
+        "spread_line": 3.5,
+        "correct": 1,
+        "brier": 0.1250203674675515,
+        "abs_error": 3.5
+      }
+    },
+    {
+      "game_id": "2026_15_DEN_LV",
+      "pass": "late",
+      "kickoff_utc": "2026-12-20T21:25:00+00:00",
+      "home_team": "LV",
+      "away_team": "DEN",
+      "home_score": 30,
+      "away_score": 31,
+      "margin": -1.0,
+      "home_win": 0,
+      "winner": "DEN",
+      "pick": "DEN",
+      "model": {
+        "p_home": 0.2264,
+        "pred_margin": -8.28,
+        "pick": "DEN",
+        "correct": 1,
+        "brier": 0.05125696,
+        "abs_error": 7.279999999999999,
+        "ats": "loss"
+      },
+      "vegas": {
+        "p_home": 0.28169014084507044,
+        "spread_line": -6.5,
+        "correct": 1,
+        "brier": 0.07934933544931562,
+        "abs_error": 5.5
+      }
+    },
+    {
+      "game_id": "2026_15_DET_MIN",
+      "pass": "late",
+      "kickoff_utc": "2026-12-21T01:20:00+00:00",
+      "home_team": "MIN",
+      "away_team": "DET",
+      "home_score": 24,
+      "away_score": 27,
+      "margin": -3.0,
+      "home_win": 0,
+      "winner": "DET",
+      "pick": "MIN",
+      "model": {
+        "p_home": 0.511,
+        "pred_margin": 0.81,
+        "pick": "MIN",
+        "correct": 0,
+        "brier": 0.261121,
+        "abs_error": 3.81,
+        "ats": "win"
+      },
+      "vegas": {
+        "p_home": 0.6385542168674698,
+        "spread_line": 4.5,
+        "correct": 0,
+        "brier": 0.40775148787922766,
+        "abs_error": 7.5
       }
     }
   ]
