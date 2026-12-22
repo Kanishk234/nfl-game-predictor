@@ -3,8 +3,8 @@
   "week": 15,
   "n_games": 16,
   "n_predicted": 16,
-  "n_graded": 15,
-  "complete": false,
+  "n_graded": 16,
+  "complete": true,
   "passes": [
     "early",
     "late"
@@ -12,36 +12,36 @@
   "official_rule": "latest pass generated before each game's actual kickoff",
   "rescheduled_games": [],
   "summary": {
-    "n": 15,
+    "n": 16,
     "model": {
-      "n": 15,
-      "accuracy": 0.6,
-      "brier": 0.22943963199999998,
-      "log_loss": 0.6446488400104882,
-      "auc": 0.6666666666666667,
-      "ece": 0.22589333333333333,
-      "spread_mae": 8.229333333333333,
+      "n": 16,
+      "accuracy": 0.5625,
+      "brier": 0.253545060625,
+      "log_loss": 0.7002249578590217,
+      "auc": 0.6166666666666667,
+      "ece": 0.26079375,
+      "spread_mae": 8.4825,
       "ats": {
-        "n": 15,
-        "mae": 8.229333333333333,
-        "rmse": 11.55839031468771,
-        "ats_w": 6,
+        "n": 16,
+        "mae": 8.4825,
+        "rmse": 11.604805577862992,
+        "ats_w": 7,
         "ats_l": 8,
         "ats_push": 1,
-        "ats_pct": 0.42857142857142855,
+        "ats_pct": 0.4666666666666667,
         "breakeven": 0.5238
       }
     },
     "vegas": {
-      "n": 15,
-      "accuracy": 0.6,
-      "brier": 0.2350049736485202,
-      "log_loss": 0.6533012190525121,
-      "auc": 0.611111111111111,
-      "ece": 0.27633874064091435,
-      "spread_mae": 8.133333333333333
+      "n": 16,
+      "accuracy": 0.5625,
+      "brier": 0.2636715944029395,
+      "log_loss": 0.7242810070033663,
+      "auc": 0.5666666666666667,
+      "ece": 0.2955851637357619,
+      "spread_mae": 8.46875
     },
-    "n_with_line": 15,
+    "n_with_line": 16,
     "head_to_head": {
       "disagreements": 2,
       "we_were_right": 1,
@@ -50,36 +50,36 @@
   },
   "by_pass": {
     "early": {
-      "n": 15,
+      "n": 16,
       "model": {
-        "n": 15,
-        "accuracy": 0.6,
-        "brier": 0.22957478866666667,
-        "log_loss": 0.6449641372151087,
-        "auc": 0.6666666666666667,
-        "ece": 0.2260466666666667,
-        "spread_mae": 8.228,
+        "n": 16,
+        "accuracy": 0.5625,
+        "brier": 0.25369138,
+        "log_loss": 0.7005785267290602,
+        "auc": 0.6166666666666667,
+        "ece": 0.26095,
+        "spread_mae": 8.481250000000001,
         "ats": {
-          "n": 15,
-          "mae": 8.228,
-          "rmse": 11.558099036317925,
-          "ats_w": 6,
+          "n": 16,
+          "mae": 8.481250000000001,
+          "rmse": 11.604533596831887,
+          "ats_w": 7,
           "ats_l": 8,
           "ats_push": 1,
-          "ats_pct": 0.42857142857142855,
+          "ats_pct": 0.4666666666666667,
           "breakeven": 0.5238
         }
       },
       "vegas": {
-        "n": 15,
-        "accuracy": 0.5333333333333333,
-        "brier": 0.23361320030944635,
-        "log_loss": 0.6492664718953162,
-        "auc": 0.6203703703703703,
-        "ece": 0.24028222892921128,
-        "spread_mae": 8.266666666666667
+        "n": 16,
+        "accuracy": 0.5,
+        "brier": 0.26188666146224043,
+        "log_loss": 0.7187924432762824,
+        "auc": 0.575,
+        "ece": 0.2614931336328663,
+        "spread_mae": 8.59375
       },
-      "n_with_line": 15,
+      "n_with_line": 16,
       "head_to_head": {
         "disagreements": 1,
         "we_were_right": 1,
@@ -87,36 +87,36 @@
       }
     },
     "late": {
-      "n": 12,
+      "n": 13,
       "model": {
-        "n": 12,
-        "accuracy": 0.5,
-        "brier": 0.27151457249999994,
-        "log_loss": 0.7361472373079855,
-        "auc": 0.5428571428571429,
-        "ece": 0.273925,
-        "spread_mae": 9.9575,
+        "n": 13,
+        "accuracy": 0.46153846153846156,
+        "brier": 0.2979462584615384,
+        "log_loss": 0.7975102748679117,
+        "auc": 0.5,
+        "ece": 0.31318461538461545,
+        "spread_mae": 10.136153846153844,
         "ats": {
-          "n": 12,
-          "mae": 9.9575,
-          "rmse": 12.891291957493372,
-          "ats_w": 4,
+          "n": 13,
+          "mae": 10.136153846153844,
+          "rmse": 12.845302343957977,
+          "ats_w": 5,
           "ats_l": 8,
           "ats_push": 0,
-          "ats_pct": 0.3333333333333333,
+          "ats_pct": 0.38461538461538464,
           "breakeven": 0.5238
         }
       },
       "vegas": {
-        "n": 12,
-        "accuracy": 0.5,
-        "brier": 0.2749383836449881,
-        "log_loss": 0.7415522920072003,
-        "auc": 0.5142857142857142,
-        "ece": 0.28285129309828355,
-        "spread_mae": 9.625
+        "n": 13,
+        "accuracy": 0.46153846153846156,
+        "brier": 0.307148577650699,
+        "log_loss": 0.8221234869501987,
+        "auc": 0.47500000000000003,
+        "ece": 0.3060382328721445,
+        "spread_mae": 9.923076923076923
       },
-      "n_with_line": 12,
+      "n_with_line": 13,
       "head_to_head": {
         "disagreements": 2,
         "we_were_right": 1,
@@ -558,6 +558,35 @@
         "correct": 0,
         "brier": 0.40775148787922766,
         "abs_error": 7.5
+      }
+    },
+    {
+      "game_id": "2026_15_NE_KC",
+      "pass": "late",
+      "kickoff_utc": "2026-12-22T01:15:00+00:00",
+      "home_team": "KC",
+      "away_team": "NE",
+      "home_score": 20,
+      "away_score": 23,
+      "margin": -3.0,
+      "home_win": 0,
+      "winner": "NE",
+      "pick": "KC",
+      "model": {
+        "p_home": 0.7843,
+        "pred_margin": 9.28,
+        "pick": "KC",
+        "correct": 0,
+        "brier": 0.61512649,
+        "abs_error": 12.28,
+        "ats": "win"
+      },
+      "vegas": {
+        "p_home": 0.8328690807799444,
+        "spread_line": 10.5,
+        "correct": 0,
+        "brier": 0.6936709057192295,
+        "abs_error": 13.5
       }
     }
   ]
