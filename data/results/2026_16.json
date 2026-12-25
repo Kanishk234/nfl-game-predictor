@@ -1,0 +1,120 @@
+{
+  "season": 2026,
+  "week": 16,
+  "n_games": 16,
+  "n_predicted": 16,
+  "n_graded": 1,
+  "complete": false,
+  "passes": [
+    "early"
+  ],
+  "official_rule": "latest pass generated before each game's actual kickoff",
+  "rescheduled_games": [],
+  "summary": {
+    "n": 1,
+    "model": {
+      "n": 1,
+      "accuracy": 1.0,
+      "brier": 0.11042329,
+      "log_loss": 0.40391630811831397,
+      "auc": NaN,
+      "ece": 0.3323,
+      "spread_mae": 1.5599999999999996,
+      "ats": {
+        "n": 1,
+        "mae": 1.5599999999999996,
+        "rmse": 1.5599999999999996,
+        "ats_w": 1,
+        "ats_l": 0,
+        "ats_push": 0,
+        "ats_pct": 1.0,
+        "breakeven": 0.5238
+      }
+    },
+    "vegas": {
+      "n": 1,
+      "accuracy": 1.0,
+      "brier": 0.07983252183274285,
+      "log_loss": 0.33204713483182,
+      "auc": NaN,
+      "ece": 0.2825464949928469,
+      "spread_mae": 2.5
+    },
+    "n_with_line": 1,
+    "head_to_head": {
+      "disagreements": 0,
+      "we_were_right": 0,
+      "vegas_was_right": 0
+    }
+  },
+  "by_pass": {
+    "early": {
+      "n": 1,
+      "model": {
+        "n": 1,
+        "accuracy": 1.0,
+        "brier": 0.11042329,
+        "log_loss": 0.40391630811831397,
+        "auc": NaN,
+        "ece": 0.3323,
+        "spread_mae": 1.5599999999999996,
+        "ats": {
+          "n": 1,
+          "mae": 1.5599999999999996,
+          "rmse": 1.5599999999999996,
+          "ats_w": 1,
+          "ats_l": 0,
+          "ats_push": 0,
+          "ats_pct": 1.0,
+          "breakeven": 0.5238
+        }
+      },
+      "vegas": {
+        "n": 1,
+        "accuracy": 1.0,
+        "brier": 0.07983252183274285,
+        "log_loss": 0.33204713483182,
+        "auc": NaN,
+        "ece": 0.2825464949928469,
+        "spread_mae": 2.5
+      },
+      "n_with_line": 1,
+      "head_to_head": {
+        "disagreements": 0,
+        "we_were_right": 0,
+        "vegas_was_right": 0
+      }
+    }
+  },
+  "games": [
+    {
+      "game_id": "2026_16_HOU_PHI",
+      "pass": "early",
+      "kickoff_utc": "2026-12-25T01:15:00+00:00",
+      "home_team": "PHI",
+      "away_team": "HOU",
+      "home_score": 13,
+      "away_score": 17,
+      "margin": -4.0,
+      "home_win": 0,
+      "winner": "HOU",
+      "pick": "HOU",
+      "model": {
+        "p_home": 0.3323,
+        "pred_margin": -5.56,
+        "pick": "HOU",
+        "correct": 1,
+        "brier": 0.11042329,
+        "abs_error": 1.5599999999999996,
+        "ats": "win"
+      },
+      "vegas": {
+        "p_home": 0.2825464949928469,
+        "spread_line": -6.5,
+        "correct": 1,
+        "brier": 0.07983252183274285,
+        "abs_error": 2.5
+      }
+    }
+  ]
+}
