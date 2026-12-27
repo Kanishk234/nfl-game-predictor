@@ -1,0 +1,527 @@
+{
+  "season": 2026,
+  "week": 16,
+  "pass": "late",
+  "fetched_at_utc": "2026-12-27T14:52:43.773516+00:00",
+  "source": {
+    "provider": "the-odds-api.com",
+    "markets": [
+      "spreads",
+      "h2h",
+      "totals"
+    ],
+    "bookmakers": [
+      "draftkings",
+      "fanduel",
+      "betmgm"
+    ],
+    "region": "us",
+    "quota": {
+      "requests_used": "27",
+      "requests_remaining": "473",
+      "requests_last": "3"
+    }
+  },
+  "n_games_in_week": 16,
+  "n_games_with_lines": 10,
+  "games_without_lines": [
+    "2026_16_BUF_DEN",
+    "2026_16_CIN_IND",
+    "2026_16_GB_CHI",
+    "2026_16_HOU_PHI",
+    "2026_16_LA_SEA",
+    "2026_16_WAS_MIN"
+  ],
+  "lines": [
+    {
+      "game_id": "2026_16_ARI_NO",
+      "kickoff_utc": "2026-12-27T18:00:00+00:00",
+      "event_id": "8fd00347b6d77ce384d83cba814430d7",
+      "commence_time": "2026-12-27T18:00:00Z",
+      "home_team": "NO",
+      "away_team": "ARI",
+      "books": {
+        "draftkings": {
+          "last_update": "2026-12-27T14:52:01Z",
+          "moneyline_home": -351,
+          "moneyline_away": 281,
+          "spread_home": -7.0,
+          "spread_home_price": -114,
+          "spread_away_price": -105,
+          "total": 45.5,
+          "over_price": -106,
+          "under_price": -114
+        },
+        "fanduel": {
+          "last_update": "2026-12-27T14:52:11Z",
+          "moneyline_home": -340,
+          "moneyline_away": 275,
+          "spread_home": -7.0,
+          "spread_home_price": -110,
+          "spread_away_price": -110,
+          "total": 44.5,
+          "over_price": -110,
+          "under_price": -110
+        },
+        "betmgm": {
+          "last_update": "2026-12-27T14:52:19Z",
+          "moneyline_home": -325,
+          "moneyline_away": 270,
+          "spread_home": -7.0,
+          "spread_home_price": -112,
+          "spread_away_price": -105,
+          "total": 44.5,
+          "over_price": -110,
+          "under_price": -108
+        }
+      },
+      "consensus": {
+        "spread_line": 7.0,
+        "total_line": 44.5,
+        "p_home_moneyline": 0.7434402332361516,
+        "n_books": 3
+      }
+    },
+    {
+      "game_id": "2026_16_CAR_PIT",
+      "kickoff_utc": "2026-12-27T18:00:00+00:00",
+      "event_id": "74cb0e112d069cdbda1671ae85531f43",
+      "commence_time": "2026-12-27T18:00:00Z",
+      "home_team": "PIT",
+      "away_team": "CAR",
+      "books": {
+        "draftkings": {
+          "last_update": "2026-12-27T14:52:01Z",
+          "moneyline_home": 135,
+          "moneyline_away": -160,
+          "spread_home": 3.0,
+          "spread_home_price": -118,
+          "spread_away_price": -102,
+          "total": 42.5,
+          "over_price": -115,
+          "under_price": -105
+        },
+        "fanduel": {
+          "last_update": "2026-12-27T14:52:11Z",
+          "moneyline_home": 126,
+          "moneyline_away": -148,
+          "spread_home": 2.5,
+          "spread_home_price": 100,
+          "spread_away_price": -120,
+          "total": 42.5,
+          "over_price": -116,
+          "under_price": -104
+        },
+        "betmgm": {
+          "last_update": "2026-12-27T14:52:19Z",
+          "moneyline_home": 130,
+          "moneyline_away": -155,
+          "spread_home": 3.0,
+          "spread_home_price": -118,
+          "spread_away_price": 100,
+          "total": 43.0,
+          "over_price": -108,
+          "under_price": -110
+        }
+      },
+      "consensus": {
+        "spread_line": -3.0,
+        "total_line": 42.5,
+        "p_home_moneyline": 0.4170073589533933,
+        "n_books": 3
+      }
+    },
+    {
+      "game_id": "2026_16_CLE_BAL",
+      "kickoff_utc": "2026-12-27T18:00:00+00:00",
+      "event_id": "0f23afce92c2f0af28973c0a7533763e",
+      "commence_time": "2026-12-27T18:00:00Z",
+      "home_team": "BAL",
+      "away_team": "CLE",
+      "books": {
+        "draftkings": {
+          "last_update": "2026-12-27T14:52:01Z",
+          "moneyline_home": -160,
+          "moneyline_away": 135,
+          "spread_home": -3.0,
+          "spread_home_price": -111,
+          "spread_away_price": -108,
+          "total": 42.5,
+          "over_price": -105,
+          "under_price": -114
+        },
+        "fanduel": {
+          "last_update": "2026-12-27T14:52:11Z",
+          "moneyline_home": -162,
+          "moneyline_away": 136,
+          "spread_home": -3.0,
+          "spread_home_price": -108,
+          "spread_away_price": -112,
+          "total": 42.5,
+          "over_price": -110,
+          "under_price": -110
+        },
+        "betmgm": {
+          "last_update": "2026-12-27T14:52:19Z",
+          "moneyline_home": -160,
+          "moneyline_away": 135,
+          "spread_home": -3.0,
+          "spread_home_price": -108,
+          "spread_away_price": -110,
+          "total": 42.0,
+          "over_price": -110,
+          "under_price": -108
+        }
+      },
+      "consensus": {
+        "spread_line": 3.0,
+        "total_line": 42.5,
+        "p_home_moneyline": 0.5911949685534592,
+        "n_books": 3
+      }
+    },
+    {
+      "game_id": "2026_16_LAC_MIA",
+      "kickoff_utc": "2026-12-27T18:00:00+00:00",
+      "event_id": "fe2eb511d4c2da3a8e88b85b4f4e9f7e",
+      "commence_time": "2026-12-27T18:00:00Z",
+      "home_team": "MIA",
+      "away_team": "LAC",
+      "books": {
+        "draftkings": {
+          "last_update": "2026-12-27T14:52:01Z",
+          "moneyline_home": 189,
+          "moneyline_away": -227,
+          "spread_home": 4.5,
+          "spread_home_price": -114,
+          "spread_away_price": -105,
+          "total": 42.5,
+          "over_price": -110,
+          "under_price": -109
+        },
+        "fanduel": {
+          "last_update": "2026-12-27T14:52:11Z",
+          "moneyline_home": 180,
+          "moneyline_away": -215,
+          "spread_home": 3.5,
+          "spread_home_price": 100,
+          "spread_away_price": -120,
+          "total": 42.5,
+          "over_price": -112,
+          "under_price": -108
+        },
+        "betmgm": {
+          "last_update": "2026-12-27T14:52:19Z",
+          "moneyline_home": 185,
+          "moneyline_away": -225,
+          "spread_home": 4.5,
+          "spread_home_price": -110,
+          "spread_away_price": -108,
+          "total": 42.5,
+          "over_price": -108,
+          "under_price": -110
+        }
+      },
+      "consensus": {
+        "spread_line": -4.5,
+        "total_line": 42.5,
+        "p_home_moneyline": 0.33635187580853815,
+        "n_books": 3
+      }
+    },
+    {
+      "game_id": "2026_16_NE_NYJ",
+      "kickoff_utc": "2026-12-27T18:00:00+00:00",
+      "event_id": "669a7b568c2a64f9a136dadb0eda1da8",
+      "commence_time": "2026-12-27T18:00:00Z",
+      "home_team": "NYJ",
+      "away_team": "NE",
+      "books": {
+        "draftkings": {
+          "last_update": "2026-12-27T14:52:01Z",
+          "moneyline_home": -135,
+          "moneyline_away": 114,
+          "spread_home": -2.5,
+          "spread_home_price": -111,
+          "spread_away_price": -108,
+          "total": 40.5,
+          "over_price": -116,
+          "under_price": -103
+        },
+        "fanduel": {
+          "last_update": "2026-12-27T14:52:11Z",
+          "moneyline_home": -142,
+          "moneyline_away": 120,
+          "spread_home": -2.5,
+          "spread_home_price": -115,
+          "spread_away_price": -105,
+          "total": 40.5,
+          "over_price": -115,
+          "under_price": -105
+        },
+        "betmgm": {
+          "last_update": "2026-12-27T14:52:19Z",
+          "moneyline_home": -140,
+          "moneyline_away": 115,
+          "spread_home": -2.5,
+          "spread_home_price": -112,
+          "spread_away_price": -105,
+          "total": 41.0,
+          "over_price": -108,
+          "under_price": -110
+        }
+      },
+      "consensus": {
+        "spread_line": 2.5,
+        "total_line": 40.5,
+        "p_home_moneyline": 0.5563770794824399,
+        "n_books": 3
+      }
+    },
+    {
+      "game_id": "2026_16_TB_ATL",
+      "kickoff_utc": "2026-12-27T18:00:00+00:00",
+      "event_id": "bd13d00f06ad222b0a1b6ea4d0add763",
+      "commence_time": "2026-12-27T18:00:00Z",
+      "home_team": "ATL",
+      "away_team": "TB",
+      "books": {
+        "draftkings": {
+          "last_update": "2026-12-27T14:52:01Z",
+          "moneyline_home": 153,
+          "moneyline_away": -182,
+          "spread_home": 3.5,
+          "spread_home_price": -115,
+          "spread_away_price": -104,
+          "total": 40.5,
+          "over_price": -117,
+          "under_price": -102
+        },
+        "fanduel": {
+          "last_update": "2026-12-27T14:52:11Z",
+          "moneyline_home": 142,
+          "moneyline_away": -168,
+          "spread_home": 3.5,
+          "spread_home_price": -120,
+          "spread_away_price": 100,
+          "total": 40.5,
+          "over_price": -115,
+          "under_price": -105
+        },
+        "betmgm": {
+          "last_update": "2026-12-27T14:52:19Z",
+          "moneyline_home": 145,
+          "moneyline_away": -175,
+          "spread_home": 3.0,
+          "spread_home_price": -102,
+          "spread_away_price": -118,
+          "total": 41.0,
+          "over_price": -108,
+          "under_price": -110
+        }
+      },
+      "consensus": {
+        "spread_line": -3.5,
+        "total_line": 40.5,
+        "p_home_moneyline": 0.39076376554174075,
+        "n_books": 3
+      }
+    },
+    {
+      "game_id": "2026_16_TEN_LV",
+      "kickoff_utc": "2026-12-27T21:05:00+00:00",
+      "event_id": "29425f5c68826d615277cf9be2b82e00",
+      "commence_time": "2026-12-27T21:05:00Z",
+      "home_team": "LV",
+      "away_team": "TEN",
+      "books": {
+        "draftkings": {
+          "last_update": "2026-12-27T14:52:01Z",
+          "moneyline_home": -153,
+          "moneyline_away": 130,
+          "spread_home": -3.0,
+          "spread_home_price": -105,
+          "spread_away_price": -114,
+          "total": 51.5,
+          "over_price": -111,
+          "under_price": -108
+        },
+        "fanduel": {
+          "last_update": "2026-12-27T14:52:11Z",
+          "moneyline_home": -154,
+          "moneyline_away": 130,
+          "spread_home": -3.0,
+          "spread_home_price": -108,
+          "spread_away_price": -112,
+          "total": 51.5,
+          "over_price": -105,
+          "under_price": -115
+        },
+        "betmgm": {
+          "last_update": "2026-12-27T14:52:19Z",
+          "moneyline_home": -155,
+          "moneyline_away": 130,
+          "spread_home": -3.0,
+          "spread_home_price": -102,
+          "spread_away_price": -118,
+          "total": 51.0,
+          "over_price": -112,
+          "under_price": -105
+        }
+      },
+      "consensus": {
+        "spread_line": 3.0,
+        "total_line": 51.5,
+        "p_home_moneyline": 0.5823742190069057,
+        "n_books": 3
+      }
+    },
+    {
+      "game_id": "2026_16_SF_KC",
+      "kickoff_utc": "2026-12-27T21:25:00+00:00",
+      "event_id": "fc7cce3ae7c73cc7151357829e11b6d5",
+      "commence_time": "2026-12-27T21:25:00Z",
+      "home_team": "KC",
+      "away_team": "SF",
+      "books": {
+        "draftkings": {
+          "last_update": "2026-12-27T14:52:01Z",
+          "moneyline_home": 129,
+          "moneyline_away": -153,
+          "spread_home": 2.5,
+          "spread_home_price": -104,
+          "spread_away_price": -115,
+          "total": 47.5,
+          "over_price": -110,
+          "under_price": -109
+        },
+        "fanduel": {
+          "last_update": "2026-12-27T14:52:11Z",
+          "moneyline_home": 136,
+          "moneyline_away": -162,
+          "spread_home": 2.5,
+          "spread_home_price": 100,
+          "spread_away_price": -120,
+          "total": 47.5,
+          "over_price": -104,
+          "under_price": -116
+        },
+        "betmgm": {
+          "last_update": "2026-12-27T14:52:19Z",
+          "moneyline_home": 130,
+          "moneyline_away": -155,
+          "spread_home": 2.5,
+          "spread_home_price": 100,
+          "spread_away_price": -118,
+          "total": 47.5,
+          "over_price": -110,
+          "under_price": -108
+        }
+      },
+      "consensus": {
+        "spread_line": -2.5,
+        "total_line": 47.5,
+        "p_home_moneyline": 0.4170073589533933,
+        "n_books": 3
+      }
+    },
+    {
+      "game_id": "2026_16_JAX_DAL",
+      "kickoff_utc": "2026-12-28T01:20:00+00:00",
+      "event_id": "b1c4ec04c3398a9efa25492000858384",
+      "commence_time": "2026-12-28T01:20:00Z",
+      "home_team": "DAL",
+      "away_team": "JAX",
+      "books": {
+        "draftkings": {
+          "last_update": "2026-12-27T14:52:01Z",
+          "moneyline_home": 147,
+          "moneyline_away": -175,
+          "spread_home": 3.0,
+          "spread_home_price": -102,
+          "spread_away_price": -118,
+          "total": 55.5,
+          "over_price": -108,
+          "under_price": -111
+        },
+        "fanduel": {
+          "last_update": "2026-12-27T14:52:11Z",
+          "moneyline_home": 152,
+          "moneyline_away": -180,
+          "spread_home": 3.5,
+          "spread_home_price": -120,
+          "spread_away_price": 100,
+          "total": 55.5,
+          "over_price": -105,
+          "under_price": -115
+        },
+        "betmgm": {
+          "last_update": "2026-12-27T14:52:19Z",
+          "moneyline_home": 150,
+          "moneyline_away": -185,
+          "spread_home": 3.5,
+          "spread_home_price": -120,
+          "spread_away_price": 100,
+          "total": 55.5,
+          "over_price": -108,
+          "under_price": -112
+        }
+      },
+      "consensus": {
+        "spread_line": -3.5,
+        "total_line": 55.5,
+        "p_home_moneyline": 0.38167938931297707,
+        "n_books": 3
+      }
+    },
+    {
+      "game_id": "2026_16_NYG_DET",
+      "kickoff_utc": "2026-12-29T01:15:00+00:00",
+      "event_id": "ca92c191ebf7361ea56f9bbc09a5f51b",
+      "commence_time": "2026-12-29T01:15:00Z",
+      "home_team": "DET",
+      "away_team": "NYG",
+      "books": {
+        "draftkings": {
+          "last_update": "2026-12-27T14:52:01Z",
+          "moneyline_home": -289,
+          "moneyline_away": 236,
+          "spread_home": -6.0,
+          "spread_home_price": -111,
+          "spread_away_price": -108,
+          "total": 50.5,
+          "over_price": -106,
+          "under_price": -113
+        },
+        "fanduel": {
+          "last_update": "2026-12-27T14:52:11Z",
+          "moneyline_home": -275,
+          "moneyline_away": 225,
+          "spread_home": -5.5,
+          "spread_home_price": -115,
+          "spread_away_price": -105,
+          "total": 49.5,
+          "over_price": -115,
+          "under_price": -105
+        },
+        "betmgm": {
+          "last_update": "2026-12-27T14:52:19Z",
+          "moneyline_home": -275,
+          "moneyline_away": 225,
+          "spread_home": -6.0,
+          "spread_home_price": -108,
+          "spread_away_price": -110,
+          "total": 50.0,
+          "over_price": -110,
+          "under_price": -108
+        }
+      },
+      "consensus": {
+        "spread_line": 6.0,
+        "total_line": 50.0,
+        "p_home_moneyline": 0.7044334975369458,
+        "n_books": 3
+      }
+    }
+  ]
+}
