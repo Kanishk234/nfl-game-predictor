@@ -3,8 +3,8 @@
   "week": 16,
   "n_games": 16,
   "n_predicted": 16,
-  "n_graded": 15,
-  "complete": false,
+  "n_graded": 16,
+  "complete": true,
   "passes": [
     "early",
     "late"
@@ -12,36 +12,36 @@
   "official_rule": "latest pass generated before each game's actual kickoff",
   "rescheduled_games": [],
   "summary": {
-    "n": 15,
+    "n": 16,
     "model": {
-      "n": 15,
-      "accuracy": 0.8666666666666667,
-      "brier": 0.18677753133333333,
-      "log_loss": 0.5644113856723284,
-      "auc": 0.875,
-      "ece": 0.3095133333333333,
-      "spread_mae": 9.208,
+      "n": 16,
+      "accuracy": 0.875,
+      "brier": 0.17772281625000003,
+      "log_loss": 0.5434504163814986,
+      "auc": 0.890625,
+      "ece": 0.277375,
+      "spread_mae": 8.849375,
       "ats": {
-        "n": 15,
-        "mae": 9.208,
-        "rmse": 12.556415624426156,
-        "ats_w": 4,
+        "n": 16,
+        "mae": 8.849375,
+        "rmse": 12.188607641974533,
+        "ats_w": 5,
         "ats_l": 10,
         "ats_push": 1,
-        "ats_pct": 0.2857142857142857,
+        "ats_pct": 0.3333333333333333,
         "breakeven": 0.5238
       }
     },
     "vegas": {
-      "n": 15,
-      "accuracy": 0.8666666666666667,
-      "brier": 0.1752860374509682,
-      "log_loss": 0.539598025157651,
-      "auc": 0.8839285714285714,
-      "ece": 0.3111269066677391,
-      "spread_mae": 8.3
+      "n": 16,
+      "accuracy": 0.875,
+      "brier": 0.16979063244642287,
+      "log_loss": 0.5277707328841653,
+      "auc": 0.8828125,
+      "ece": 0.27320856859706455,
+      "spread_mae": 7.84375
     },
-    "n_with_line": 15,
+    "n_with_line": 16,
     "head_to_head": {
       "disagreements": 0,
       "we_were_right": 0,
@@ -50,36 +50,36 @@
   },
   "by_pass": {
     "early": {
-      "n": 15,
+      "n": 16,
       "model": {
-        "n": 15,
-        "accuracy": 0.8666666666666667,
-        "brier": 0.18691009466666667,
-        "log_loss": 0.5646958867162376,
-        "auc": 0.875,
-        "ece": 0.30977333333333334,
-        "spread_mae": 9.208666666666666,
+        "n": 16,
+        "accuracy": 0.875,
+        "brier": 0.17783686937499998,
+        "log_loss": 0.5436857093338883,
+        "auc": 0.890625,
+        "ece": 0.27764375,
+        "spread_mae": 8.85125,
         "ats": {
-          "n": 15,
-          "mae": 9.208666666666666,
-          "rmse": 12.5594418665799,
-          "ats_w": 5,
+          "n": 16,
+          "mae": 8.85125,
+          "rmse": 12.19188715909067,
+          "ats_w": 6,
           "ats_l": 9,
           "ats_push": 1,
-          "ats_pct": 0.35714285714285715,
+          "ats_pct": 0.4,
           "breakeven": 0.5238
         }
       },
       "vegas": {
-        "n": 15,
-        "accuracy": 0.8666666666666667,
-        "brier": 0.17904487764768523,
-        "log_loss": 0.5479923492205041,
-        "auc": 0.8214285714285714,
-        "ece": 0.28318422436836566,
-        "spread_mae": 8.4
+        "n": 16,
+        "accuracy": 0.875,
+        "brier": 0.17331454513084504,
+        "log_loss": 0.5356404116930902,
+        "auc": 0.828125,
+        "ece": 0.24701230394140195,
+        "spread_mae": 7.9375
       },
-      "n_with_line": 15,
+      "n_with_line": 16,
       "head_to_head": {
         "disagreements": 0,
         "we_were_right": 0,
@@ -87,36 +87,36 @@
       }
     },
     "late": {
-      "n": 9,
+      "n": 10,
       "model": {
-        "n": 9,
-        "accuracy": 0.8888888888888888,
-        "brier": 0.17680331333333335,
-        "log_loss": 0.5413596287016732,
+        "n": 10,
+        "accuracy": 0.9,
+        "brier": 0.16331319100000002,
+        "log_loss": 0.5101272535334106,
         "auc": 1.0,
-        "ece": 0.31708888888888886,
-        "spread_mae": 11.128888888888888,
+        "ece": 0.30584999999999996,
+        "spread_mae": 10.363,
         "ats": {
-          "n": 9,
-          "mae": 11.128888888888888,
-          "rmse": 14.732605562719266,
-          "ats_w": 2,
+          "n": 10,
+          "mae": 10.363,
+          "rmse": 14.019585942530542,
+          "ats_w": 3,
           "ats_l": 6,
           "ats_push": 1,
-          "ats_pct": 0.25,
+          "ats_pct": 0.3333333333333333,
           "breakeven": 0.5238
         }
       },
       "vegas": {
-        "n": 9,
-        "accuracy": 0.8888888888888888,
-        "brier": 0.1699378526887712,
-        "log_loss": 0.5277288960122968,
-        "auc": 0.975,
-        "ece": 0.3112659791641681,
-        "spread_mae": 10.166666666666666
+        "n": 10,
+        "accuracy": 0.9,
+        "brier": 0.16168002315771834,
+        "log_loss": 0.5099921412892552,
+        "auc": 0.9791666666666667,
+        "ece": 0.3096960314940567,
+        "spread_mae": 9.25
       },
-      "n_with_line": 9,
+      "n_with_line": 10,
       "head_to_head": {
         "disagreements": 0,
         "we_were_right": 0,
@@ -558,6 +558,35 @@
         "correct": 1,
         "brier": 0.1456791562263271,
         "abs_error": 2.5
+      }
+    },
+    {
+      "game_id": "2026_16_NYG_DET",
+      "pass": "late",
+      "kickoff_utc": "2026-12-29T01:15:00+00:00",
+      "home_team": "DET",
+      "away_team": "NYG",
+      "home_score": 17,
+      "away_score": 10,
+      "margin": 7.0,
+      "home_win": 1,
+      "winner": "DET",
+      "pick": "DET",
+      "model": {
+        "p_home": 0.7953,
+        "pred_margin": 10.47,
+        "pick": "DET",
+        "correct": 1,
+        "brier": 0.041902089999999996,
+        "abs_error": 3.4700000000000006,
+        "ats": "win"
+      },
+      "vegas": {
+        "p_home": 0.7044334975369458,
+        "spread_line": 6.0,
+        "correct": 1,
+        "brier": 0.0873595573782426,
+        "abs_error": 1.0
       }
     }
   ]
