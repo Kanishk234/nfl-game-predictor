@@ -1,0 +1,299 @@
+{
+  "season": 2026,
+  "week": 17,
+  "pass": "early",
+  "generated_at_utc": "2026-12-31T20:12:10.895045+00:00",
+  "gate": {
+    "earliest_kickoff_utc": "2027-01-01T01:15:00+00:00",
+    "seconds_before_first_kickoff": 18169
+  },
+  "model": {
+    "learner": "linear",
+    "params": {
+      "C": 0.1,
+      "alpha": 10.0
+    },
+    "n_features": 30,
+    "feature_hash": "1a05ece3a281",
+    "n_train": 6739,
+    "trained_through_game": "2026_16_NYG_DET",
+    "trained_through_utc": "2026-12-29T01:15:00+00:00",
+    "trained_at_utc": "2026-12-31T20:12:10.886609+00:00",
+    "code_version": "8f63d8e"
+  },
+  "n_games": 16,
+  "predictions": [
+    {
+      "game_id": "2026_17_BAL_CIN",
+      "kickoff_utc": "2027-01-01T01:15:00+00:00",
+      "home_team": "CIN",
+      "away_team": "BAL",
+      "p_home": 0.7565,
+      "pred_margin": 9.19,
+      "pick": "CIN",
+      "vegas": {
+        "spread_line": 10.5,
+        "total_line": 51.5,
+        "p_home_moneyline": 0.826380398102411,
+        "p_home_from_spread": 0.8162153739597728,
+        "n_books": 3
+      },
+      "feature_as_of_utc": "2026-12-29T05:15:00+00:00"
+    },
+    {
+      "game_id": "2026_17_WAS_JAX",
+      "kickoff_utc": "2027-01-02T21:30:00+00:00",
+      "home_team": "JAX",
+      "away_team": "WAS",
+      "p_home": 0.7637,
+      "pred_margin": 9.34,
+      "pick": "JAX",
+      "vegas": {
+        "spread_line": 6.5,
+        "total_line": 43.5,
+        "p_home_moneyline": 0.7241379310344829,
+        "p_home_from_spread": 0.7122617599566784,
+        "n_books": 3
+      },
+      "feature_as_of_utc": "2026-12-29T05:15:00+00:00"
+    },
+    {
+      "game_id": "2026_17_KC_LAC",
+      "kickoff_utc": "2027-01-03T01:00:00+00:00",
+      "home_team": "LAC",
+      "away_team": "KC",
+      "p_home": 0.2709,
+      "pred_margin": -7.01,
+      "pick": "KC",
+      "vegas": {
+        "spread_line": -7.5,
+        "total_line": 44.0,
+        "p_home_moneyline": 0.2272423472797754,
+        "p_home_from_spread": 0.2424262111596983,
+        "n_books": 3
+      },
+      "feature_as_of_utc": "2026-12-29T05:15:00+00:00"
+    },
+    {
+      "game_id": "2026_17_BUF_MIA",
+      "kickoff_utc": "2027-01-03T18:00:00+00:00",
+      "home_team": "MIA",
+      "away_team": "BUF",
+      "p_home": 0.0714,
+      "pred_margin": -18.73,
+      "pick": "BUF",
+      "vegas": {
+        "spread_line": -16.5,
+        "total_line": 43.5,
+        "p_home_moneyline": 0.0845771144278607,
+        "p_home_from_spread": 0.07910337882842322,
+        "n_books": 3
+      },
+      "feature_as_of_utc": "2026-12-29T05:15:00+00:00"
+    },
+    {
+      "game_id": "2026_17_IND_CLE",
+      "kickoff_utc": "2027-01-03T18:00:00+00:00",
+      "home_team": "CLE",
+      "away_team": "IND",
+      "p_home": 0.6347,
+      "pred_margin": 4.3,
+      "pick": "CLE",
+      "vegas": {
+        "spread_line": 6.5,
+        "total_line": 41.5,
+        "p_home_moneyline": 0.717453505007153,
+        "p_home_from_spread": 0.7122617599566784,
+        "n_books": 3
+      },
+      "feature_as_of_utc": "2026-12-29T05:15:00+00:00"
+    },
+    {
+      "game_id": "2026_17_LA_TB",
+      "kickoff_utc": "2027-01-03T18:00:00+00:00",
+      "home_team": "TB",
+      "away_team": "LA",
+      "p_home": 0.432,
+      "pred_margin": -1.43,
+      "pick": "LA",
+      "vegas": {
+        "spread_line": -3.5,
+        "total_line": 40.5,
+        "p_home_moneyline": 0.3614457831325302,
+        "p_home_from_spread": 0.36472735382925786,
+        "n_books": 3
+      },
+      "feature_as_of_utc": "2026-12-29T05:15:00+00:00"
+    },
+    {
+      "game_id": "2026_17_MIN_NYJ",
+      "kickoff_utc": "2027-01-03T18:00:00+00:00",
+      "home_team": "NYJ",
+      "away_team": "MIN",
+      "p_home": 0.4887,
+      "pred_margin": -0.18,
+      "pick": "MIN",
+      "vegas": {
+        "spread_line": -4.0,
+        "total_line": 38.5,
+        "p_home_moneyline": 0.3614457831325302,
+        "p_home_from_spread": 0.34797118160932056,
+        "n_books": 3
+      },
+      "feature_as_of_utc": "2026-12-29T05:15:00+00:00"
+    },
+    {
+      "game_id": "2026_17_NO_ATL",
+      "kickoff_utc": "2027-01-03T18:00:00+00:00",
+      "home_team": "ATL",
+      "away_team": "NO",
+      "p_home": 0.4968,
+      "pred_margin": 0.17,
+      "pick": "NO",
+      "vegas": {
+        "spread_line": -2.5,
+        "total_line": 45.0,
+        "p_home_moneyline": 0.4532304725168756,
+        "p_home_from_spread": 0.3992060515692222,
+        "n_books": 3
+      },
+      "feature_as_of_utc": "2026-12-29T05:15:00+00:00"
+    },
+    {
+      "game_id": "2026_17_NYG_DAL",
+      "kickoff_utc": "2027-01-03T18:00:00+00:00",
+      "home_team": "DAL",
+      "away_team": "NYG",
+      "p_home": 0.5567,
+      "pred_margin": 2.27,
+      "pick": "DAL",
+      "vegas": {
+        "spread_line": 3.0,
+        "total_line": 53.5,
+        "p_home_moneyline": 0.5911949685534592,
+        "p_home_from_spread": 0.5974712971667108,
+        "n_books": 3
+      },
+      "feature_as_of_utc": "2026-12-29T05:15:00+00:00"
+    },
+    {
+      "game_id": "2026_17_PIT_TEN",
+      "kickoff_utc": "2027-01-03T18:00:00+00:00",
+      "home_team": "TEN",
+      "away_team": "PIT",
+      "p_home": 0.4892,
+      "pred_margin": -0.52,
+      "pick": "PIT",
+      "vegas": {
+        "spread_line": -2.5,
+        "total_line": 38.5,
+        "p_home_moneyline": 0.43439716312056736,
+        "p_home_from_spread": 0.3992060515692222,
+        "n_books": 3
+      },
+      "feature_as_of_utc": "2026-12-29T05:15:00+00:00"
+    },
+    {
+      "game_id": "2026_17_SEA_CAR",
+      "kickoff_utc": "2027-01-03T18:00:00+00:00",
+      "home_team": "CAR",
+      "away_team": "SEA",
+      "p_home": 0.3959,
+      "pred_margin": -2.38,
+      "pick": "SEA",
+      "vegas": {
+        "spread_line": -3.5,
+        "total_line": 45.5,
+        "p_home_moneyline": 0.35347776510832385,
+        "p_home_from_spread": 0.36472735382925786,
+        "n_books": 3
+      },
+      "feature_as_of_utc": "2026-12-29T05:15:00+00:00"
+    },
+    {
+      "game_id": "2026_17_LV_ARI",
+      "kickoff_utc": "2027-01-03T21:05:00+00:00",
+      "home_team": "ARI",
+      "away_team": "LV",
+      "p_home": 0.4043,
+      "pred_margin": -2.67,
+      "pick": "LV",
+      "vegas": {
+        "spread_line": -5.5,
+        "total_line": 46.5,
+        "p_home_moneyline": 0.3120124804992199,
+        "p_home_from_spread": 0.3000281391976383,
+        "n_books": 3
+      },
+      "feature_as_of_utc": "2026-12-29T05:15:00+00:00"
+    },
+    {
+      "game_id": "2026_17_DET_CHI",
+      "kickoff_utc": "2027-01-03T21:25:00+00:00",
+      "home_team": "CHI",
+      "away_team": "DET",
+      "p_home": 0.5101,
+      "pred_margin": 1.52,
+      "pick": "CHI",
+      "vegas": {
+        "spread_line": 5.5,
+        "total_line": 50.0,
+        "p_home_moneyline": 0.6818181818181818,
+        "p_home_from_spread": 0.6814111477948258,
+        "n_books": 3
+      },
+      "feature_as_of_utc": "2026-12-29T05:15:00+00:00"
+    },
+    {
+      "game_id": "2026_17_PHI_SF",
+      "kickoff_utc": "2027-01-03T21:25:00+00:00",
+      "home_team": "SF",
+      "away_team": "PHI",
+      "p_home": 0.9188,
+      "pred_margin": 18.46,
+      "pick": "SF",
+      "vegas": {
+        "spread_line": 16.5,
+        "total_line": 41.5,
+        "p_home_moneyline": 0.9195402298850576,
+        "p_home_from_spread": 0.9143303081334769,
+        "n_books": 3
+      },
+      "feature_as_of_utc": "2026-12-29T05:15:00+00:00"
+    },
+    {
+      "game_id": "2026_17_DEN_NE",
+      "kickoff_utc": "2027-01-04T01:20:00+00:00",
+      "home_team": "NE",
+      "away_team": "DEN",
+      "p_home": 0.3145,
+      "pred_margin": -4.81,
+      "pick": "DEN",
+      "vegas": {
+        "spread_line": -2.5,
+        "total_line": 38.5,
+        "p_home_moneyline": 0.42928940388105546,
+        "p_home_from_spread": 0.3992060515692222,
+        "n_books": 3
+      },
+      "feature_as_of_utc": "2026-12-29T05:15:00+00:00"
+    },
+    {
+      "game_id": "2026_17_HOU_GB",
+      "kickoff_utc": "2027-01-05T01:15:00+00:00",
+      "home_team": "GB",
+      "away_team": "HOU",
+      "p_home": 0.6297,
+      "pred_margin": 4.09,
+      "pick": "GB",
+      "vegas": {
+        "spread_line": 3.5,
+        "total_line": 41.0,
+        "p_home_moneyline": 0.6233894945490586,
+        "p_home_from_spread": 0.6149114018806823,
+        "n_books": 3
+      },
+      "feature_as_of_utc": "2026-12-29T05:15:00+00:00"
+    }
+  ]
+}
