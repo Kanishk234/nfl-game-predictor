@@ -1,0 +1,120 @@
+{
+  "season": 2026,
+  "week": 17,
+  "n_games": 16,
+  "n_predicted": 16,
+  "n_graded": 1,
+  "complete": false,
+  "passes": [
+    "early"
+  ],
+  "official_rule": "latest pass generated before each game's actual kickoff",
+  "rescheduled_games": [],
+  "summary": {
+    "n": 1,
+    "model": {
+      "n": 1,
+      "accuracy": 1.0,
+      "brier": 0.059292250000000025,
+      "log_loss": 0.2790527457537265,
+      "auc": NaN,
+      "ece": 0.24350000000000005,
+      "spread_mae": 2.1899999999999995,
+      "ats": {
+        "n": 1,
+        "mae": 2.1899999999999995,
+        "rmse": 2.1899999999999995,
+        "ats_w": 1,
+        "ats_l": 0,
+        "ats_push": 0,
+        "ats_pct": 1.0,
+        "breakeven": 0.5238
+      }
+    },
+    "vegas": {
+      "n": 1,
+      "accuracy": 1.0,
+      "brier": 0.030143766163077276,
+      "log_loss": 0.1907000810824046,
+      "auc": NaN,
+      "ece": 0.17361960189758896,
+      "spread_mae": 3.5
+    },
+    "n_with_line": 1,
+    "head_to_head": {
+      "disagreements": 0,
+      "we_were_right": 0,
+      "vegas_was_right": 0
+    }
+  },
+  "by_pass": {
+    "early": {
+      "n": 1,
+      "model": {
+        "n": 1,
+        "accuracy": 1.0,
+        "brier": 0.059292250000000025,
+        "log_loss": 0.2790527457537265,
+        "auc": NaN,
+        "ece": 0.24350000000000005,
+        "spread_mae": 2.1899999999999995,
+        "ats": {
+          "n": 1,
+          "mae": 2.1899999999999995,
+          "rmse": 2.1899999999999995,
+          "ats_w": 1,
+          "ats_l": 0,
+          "ats_push": 0,
+          "ats_pct": 1.0,
+          "breakeven": 0.5238
+        }
+      },
+      "vegas": {
+        "n": 1,
+        "accuracy": 1.0,
+        "brier": 0.030143766163077276,
+        "log_loss": 0.1907000810824046,
+        "auc": NaN,
+        "ece": 0.17361960189758896,
+        "spread_mae": 3.5
+      },
+      "n_with_line": 1,
+      "head_to_head": {
+        "disagreements": 0,
+        "we_were_right": 0,
+        "vegas_was_right": 0
+      }
+    }
+  },
+  "games": [
+    {
+      "game_id": "2026_17_BAL_CIN",
+      "pass": "early",
+      "kickoff_utc": "2027-01-01T01:15:00+00:00",
+      "home_team": "CIN",
+      "away_team": "BAL",
+      "home_score": 37,
+      "away_score": 30,
+      "margin": 7.0,
+      "home_win": 1,
+      "winner": "CIN",
+      "pick": "CIN",
+      "model": {
+        "p_home": 0.7565,
+        "pred_margin": 9.19,
+        "pick": "CIN",
+        "correct": 1,
+        "brier": 0.059292250000000025,
+        "abs_error": 2.1899999999999995,
+        "ats": "win"
+      },
+      "vegas": {
+        "p_home": 0.826380398102411,
+        "spread_line": 10.5,
+        "correct": 1,
+        "brier": 0.030143766163077276,
+        "abs_error": 3.5
+      }
+    }
+  ]
+}
